@@ -1,16 +1,28 @@
-﻿# Dev Journal
+# Dev Journal
 
 A Markdown-powered daily learning log to capture wins, questions, and resource links.
 
 ## Snapshot
-- Planned stack: React + Vite + Tailwind
+- Stack: React + Vite + Tailwind CSS
 - Purpose: lightweight personal notebook you can deploy quickly
-- Status: scaffolding not started yet
+- Status: Editor, autosave, and timeline filtering ready for iteration
+
+## Features
+- Live Markdown editor with preview pane powered by `react-markdown` and GFM support.
+- Autosaves your in-progress draft locally and publishes to a timeline on demand.
+- Tag chips and keyword search to filter previous entries without leaving the page.
+- Timeline cards with quick edit/preview actions for rapid iteration.
+
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+The project shares ESLint and Prettier settings from the repo root. Run `npm run lint` before committing to stay consistent.
 
 ## TODO
-- [ ] Bootstrap a fresh Vite React app with Tailwind configured
-- [ ] Design a simple entry editor with autosave to local storage
-- [ ] Add filtering by tag or date to browse past notes
 - [ ] Write basic tests for the entry reducer logic
 - [ ] Prepare initial deployment to Vercel
 
